@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pi-prefilter"
+version = "0.1.0"
+description = "A 5 MB, sub-millisecond CPU-only Stage-1 prompt injection pre-filter."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Pedro Campos", email = "pedro.morgadocampos@gmail.com" }]
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.24",
+  "scipy>=1.10",
+  "scikit-learn>=1.3",
+]
+
+[project.optional-dependencies]
+hub = ["huggingface_hub>=0.20"]
+dev = ["pytest>=8.0"]
+
+[project.urls]
+Homepage = "https://github.com/mlw157/prompt-injection-prefilter"
+Repository = "https://github.com/mlw157/prompt-injection-prefilter"
+
+[tool.setuptools.packages.find]
+where = ["src"]
